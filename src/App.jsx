@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 
-const API_URL = 'http://localhost:5001/api'
+const API_URL = 'https://whatsapp-clone-backend-5rla.onrender.com/api'
 
 function App() {
   const [conversations, setConversations] = useState([])
